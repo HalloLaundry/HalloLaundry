@@ -1,16 +1,12 @@
-## Hi there 👋
+# HALLO LAUNDRY | Batam (Next.js + TypeScript + Tailwind CSS + PostgreSQL)
 
-<!--
-**HalloLaundry/HalloLaundry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Cara Menjalankan
+1. Letakkan logo Anda di `public/logo-hallo-laundry.jpg`.
+2. Salin `.env.example` menjadi `.env` lalu isi `DATABASE_URL` PostgreSQL Anda.
+3. Jalankan:
+   ```bash
+   npm install
+   npx prisma db push
+   npm run dev
+   ```
+4. Halaman utama: `/` dan riwayat log kontak PostgreSQL: `/admin/inquiries`.
