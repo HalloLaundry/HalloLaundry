@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HALLO LAUNDRY | Batam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div class="satin-preloader" id="satinPreloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <span>HL</span>
+      <small>HALLO LAUNDRY</small>
+    </div>
+  </div>
+
+  <div class="luxury-toast" id="luxuryToast" role="status" aria-live="polite">
+    <span>✦</span>
+    <span id="toastMessage">Nomor WhatsApp disalin</span>
+  </div>
+
+  <div class="top-strip">
+    HALLO LAUNDRY BATAM <span>•</span> BERSIH <span>•</span> WANGI <span>•</span> RAPI
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a href="#beranda" class="brand">
+        <div class="brand-logo-ring">
+          <img src="logo-hallo-laundry.jpg" alt="Logo HALLO LAUNDRY Batam">
+        </div>
+        <div>
+          <strong>HALLO LAUNDRY</strong>
+          <small>BATAM</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#beranda" data-nav="beranda">Beranda</a>
+        <a href="#tentang" data-nav="tentang">Tentang Kami</a>
+        <a href="#kontak" data-nav="kontak">Kontak</a>
+        <a class="button button-small" href="https://wa.me/6285765363475?text=Halo%20HALLO%20LAUNDRY%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">
+          Hubungi Kami ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>HALLO LAUNDRY · BATAM</div>
+          <h1>Urusan laundry,<br>jadi <span>lebih mudah.</span></h1>
+          <p class="hero-description">
+            Selamat datang di HALLO LAUNDRY. Kami hadir untuk membantu kebutuhan laundry Anda dengan praktis dan nyaman.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="https://wa.me/6285765363475?text=Halo%20HALLO%20LAUNDRY%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">
+              Hubungi via WhatsApp
+            </a>
+            <a class="button button-outline" href="#tentang">Kenali Kami ↓</a>
+          </div>
+          <div class="hero-location">⌖ Botania 1, Batam, Kepulauan Riau</div>
+        </div>
+
+        <div class="hero-logo-wrap reveal-scale" id="tiltZone">
+          <div class="logo-orbit orbit-one"></div>
+          <div class="logo-orbit orbit-two"></div>
+          <div class="logo-parallax" id="logoParallax">
+            <div class="hero-logo-card" id="logoCard">
+              <div class="logo-sheen" id="logoSheen"></div>
+              <img src="logo-hallo-laundry.jpg" alt="HALLO LAUNDRY Batam">
+            </div>
+          </div>
+          <div class="floating-label">
+            <span class="sparkle">✦</span>
+            <div>
+              <b>HALLO LAUNDRY</b>
+              <small>Salam hangat dari Batam</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="tentang">
+      <div class="container">
+        <div class="about-card reveal-up">
+          <div class="about-mark">HL</div>
+          <div>
+            <div class="section-kicker">TENTANG KAMI</div>
+            <h2>Kenalan dengan <span>HALLO LAUNDRY</span></h2>
+            <p>
+              HALLO LAUNDRY adalah usaha laundry yang berlokasi di Botania 1, Batam. Kami ingin menjadi pilihan yang mudah dijangkau saat Anda membutuhkan bantuan untuk urusan laundry.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="kontak">
+      <div class="container contact-layout">
+        <div class="reveal-up">
+          <div class="section-kicker">HUBUNGI KAMI</div>
+          <h2>Ada yang ingin<br><span>ditanyakan?</span></h2>
+          <p class="section-description">
+            Silakan hubungi kami melalui WhatsApp. Kami siap membantu menjawab pertanyaan Anda.
+          </p>
+        </div>
+
+        <div class="contact-panel reveal-up">
+          <div class="contact-row">
+            <div class="contact-icon">⌖</div>
+            <div>
+              <small>Alamat</small>
+              <b>Botania 1, Perumahan Bukit Raya Blok C7 No. 15, Batam</b>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">☎</div>
+            <div class="contact-info">
+              <small>WhatsApp</small>
+              <b>0857-6536-3475</b>
+            </div>
+            <button type="button" class="copy-chip" id="copyWaBtn">Salin</button>
+          </div>
+          <a class="button contact-button" href="https://wa.me/6285765363475?text=Halo%20HALLO%20LAUNDRY%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">
+            Hubungi Kami Sekarang <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div>
+        <a href="#beranda" class="footer-brand">
+          <img src="logo-hallo-laundry.jpg" alt="Logo HALLO LAUNDRY">
+          <span>HALLO LAUNDRY</span>
+        </a>
+        <p>Terima kasih telah mengunjungi HALLO LAUNDRY. Ikuti akun media sosial kami untuk mendapatkan informasi terbaru.</p>
+      </div>
+
+      <div class="social-area">
+        <h3>Temukan Kami di Media Sosial</h3>
+        <p class="social-subtitle">Tetap terhubung dengan HALLO LAUNDRY Batam.</p>
+        <div class="social-list">
+          <a class="social-link" href="https://instagram.com/hallolaundry.batam" target="_blank" rel="noopener"><b>Instagram</b><small>@hallolaundry.batam</small><i>↗</i></a>
+          <a class="social-link" href="https://threads.net/@hallolaundry.batam" target="_blank" rel="noopener"><b>Threads</b><small>@hallolaundry.batam</small><i>↗</i></a>
+          <a class="social-link" href="https://facebook.com" target="_blank" rel="noopener"><b>Facebook</b><small>Hallo Laundry</small><i>↗</i></a>
+          <a class="social-link" href="https://tiktok.com/@hallolaundry.batam" target="_blank" rel="noopener"><b>TikTok</b><small>@hallolaundry.batam</small><i>↗</i></a>
+          <a class="social-link" href="https://youtube.com/@hallolaundrybatam" target="_blank" rel="noopener"><b>YouTube</b><small>@hallolaundrybatam</small><i>↗</i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> HALLO LAUNDRY BATAM</span>
+      <span>Dibuat dengan <b>♥</b> untuk Batam</span>
+    </div>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/6285765363475?text=Halo%20HALLO%20LAUNDRY%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener" aria-label="Chat WhatsApp">WA</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
